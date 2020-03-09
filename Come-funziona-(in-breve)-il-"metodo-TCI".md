@@ -1,3 +1,5 @@
+Questo progetto è "clonato" da un precedente usato per il terremoto del centro italia del 2016 chiamato TCI.
+
 TCI (terremotocentroitalia.info) è un sito "dinamico" basato su:
 * una gestione di segnalazioni tramite issue github e da alcuni script (d'ora in poi "backend")
 * una catalogazione e impaginazione delle segnalazioni tramite jekyll (d'ora in poi "frontend")
