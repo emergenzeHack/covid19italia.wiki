@@ -7,7 +7,7 @@ Il progetto è completamente aperto e chiunque può dare il suo contributo segue
 Il nostro sito è creato con [Github](http://www.github.com).
 
 ## Diventa un contributore
-Per essere aggiunto alla lista degli sviluppatori del repository apri un issue [qui](https://github.com/emergenzehack/covid19italia/issues/new?title=%5Brichiesta%20iscrizione%5D) e richiedi l'accesso.
+Per essere aggiunto alla lista degli sviluppatori del repository apri un issue [qui](https://github.com/emergenzehack/covid19italia/issues/new?title=%5Brichiesta%20iscrizione%5D), richiedi l'accesso lasciano il tuo username Telegram [https://web.telegram.org/].
 
 ##  Aiutaci a migliorare
 
