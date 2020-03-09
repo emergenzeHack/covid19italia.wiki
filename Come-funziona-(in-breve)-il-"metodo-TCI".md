@@ -20,10 +20,11 @@ Contro:
 
 ### Script di conversione
 
-Ogni 5 minuti, uno script:
+Ogni 5 minuti, uno script (https://github.com/emergenzeHack/covid19italia/blob/master/scripts/csvupdate.sh):
 * scarica tutte le segnalazioni da github
 * decodifica lo YAML
 * crea un array JSON che contiene le segnalazioni e lo YAML convertito in JSON
+* committa eventuali differenze sul repo GIT, scatenando webhook e nuova build
 
 ## Frontend
 
