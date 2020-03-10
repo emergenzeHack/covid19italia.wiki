@@ -41,7 +41,7 @@ bundle exec jekyll build
 ```
 
 ## Risoluzione di eventuali errori
-#### Comparsa dell'errore: Invalid date '<%= Time.now.strftime('%Y-%m-%d %H:%M:%S %z') %>'
+#### Comparsa dell'errore: `Invalid date '<%= Time.now.strftime('%Y-%m-%d %H:%M:%S %z') %>'`
 Se si sono installate le dipendenze del progetto in ./vendor invece che a livello globale (evitando di usare sudo quindi),
 
 nella directory ./vendor saranno presenti dei test di jekyll che pero' non saranno eseguiti correttamente,
