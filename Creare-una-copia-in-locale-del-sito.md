@@ -28,6 +28,18 @@ Il programma stamperà a video l'indirizzo da aprire nel browser, che sarà del 
 
 Ecco fatto, tutto qui! Buon lavoro :muscle: 
 
+## Ottenere una "build"
+
+Per ottenere una versione _statica_ del sito bisogna eseguire il processo di _build_.
+
+È lo stesso processo che viene eseguito quando viene rilasciato l'aggiornamento sulla versione pubblica del sito.
+
+Per eseguire la _build_ in locale bisogna eseguire questo comando:
+
+```shell
+bundle exec jekyll build
+```
+
 ## Risoluzione di eventuali errori
 #### Comparsa dell'errore: Invalid date '<%= Time.now.strftime('%Y-%m-%d %H:%M:%S %z') %>'
 Se si sono installate le dipendenze del progetto in ./vendor invece che a livello globale (evitando di usare sudo quindi),
