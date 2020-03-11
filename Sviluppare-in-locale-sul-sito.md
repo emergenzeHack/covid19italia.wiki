@@ -1,7 +1,6 @@
 Questa breve guida ti spiegherà come creare sul tuo computer una copia del sito. In questo modo le modifiche al codice saranno immediatamente visibili nella tua copia locale, e potrai testare tutti i miglioramenti che stai progettando. Cominciamo!
 
 ## Prerequisiti
-
 Dovrai installare sul tuo computer alcuni software per lo sviluppo. Nelle pagine linkate trovi tutte le istruzioni in dettaglio.
 
 - Il linguaggio di programmazione [Ruby](https://www.ruby-lang.org/it/documentation/installation/)
@@ -14,32 +13,19 @@ Glisseremo anche su molti dettagli di git e Github, rimandandovi all'altra guida
 I comandi da inserire nel terminale (anche copia-incollando) saranno indicati in questo modo: `comando di esempio`
 
 ## Predisposizione dell'ambiente
-
-Per prima cosa verifichiamo di avere installato Ruby e bundler, che a sua volta ci aiuterà a installare tutte le dipendenze che ci servono.
-
-Su Mac con Homebrew:
-
-```
-brew install ruby
-```
-
-installa _command line developer tools_
-```
-xcode-select --install
-```
-
+Per prima cosa verifichiamo di avere installato bundler, che a sua volta ci aiuterà a installare tutte le dipendenze che ci servono.
 
 Su Ubuntu:
 
 ```
-sudo apt install ruby-full ruby-bundler zlib1g-dev
+sudo apt install build-essential git ruby-full ruby-bundler zlib1g-dev
 ```
 
 Facciamo su github il *fork* del repository, poi cloniamo il nostro fork in locale: `git clone https://github.com/nomeutente/covid19italia.git` (ricordati di sostituire il tuo vero nome utente)
 
 Portiamoci all'interno della nuova cartella: `cd covid19italia`
 
-Installiamo tutte le dipendenze del progetto: `bundle install`
+Installiamo tutte le dipendenze del progetto: `bundle install --path vendor/bundle`
 
 ## Facciamo partire il sito!
 Eseguiamo, sempre nella cartella covid19italia, `bundle exec jekyll serve`
@@ -61,17 +47,6 @@ bundle exec jekyll build
 ```
 
 ## Risoluzione di eventuali errori
-#### Comparsa dell'errore: `Invalid date '<%= Time.now.strftime('%Y-%m-%d %H:%M:%S %z') %>'`
-Se si sono installate le dipendenze del progetto in ./vendor invece che a livello globale (evitando di usare sudo quindi),
-
-nella directory ./vendor saranno presenti dei test di jekyll che pero' non saranno eseguiti correttamente,
-
-per risolvere e' necessario aggiungere
-
-`exclude: [vendor]`
-
-alla fine del file _config.yml
-
 #### Per aprire il sito da un altro computer della rete
 Se fate girare il sito su una macchina con Linux e sviluppate sotto Windows dovrete aggiungere la riga
 
