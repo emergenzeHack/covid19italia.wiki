@@ -13,7 +13,14 @@ Glisseremo anche su molti dettagli di git e Github, rimandandovi all'altra guida
 I comandi da inserire nel terminale (anche copia-incollando) saranno indicati in questo modo: `comando di esempio`
 
 ## Predisposizione dell'ambiente
-Per prima cosa verifichiamo di avere installato bundler, che a sua volta ci aiuterà a installare tutte le dipendenze che ci servono: `gem install bundler`
+Per prima cosa verifichiamo di avere installato bundler, che a sua volta ci aiuterà a installare tutte le dipendenze che ci servono.
+
+Su Ubuntu:
+
+```
+sudo apt install ruby-full zlib1g-dev
+sudo gem install bundler
+```
 
 Facciamo su github il *fork* del repository, poi cloniamo il nostro fork in locale: `git clone https://github.com/nomeutente/covid19italia.git` (ricordati di sostituire il tuo vero nome utente)
 
