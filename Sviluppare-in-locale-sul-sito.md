@@ -18,8 +18,7 @@ Per prima cosa verifichiamo di avere installato bundler, che a sua volta ci aiut
 Su Ubuntu:
 
 ```
-sudo apt install ruby-full zlib1g-dev
-sudo gem install bundler
+sudo apt install ruby-full ruby-bundler zlib1g-dev
 ```
 
 Facciamo su github il *fork* del repository, poi cloniamo il nostro fork in locale: `git clone https://github.com/nomeutente/covid19italia.git` (ricordati di sostituire il tuo vero nome utente)
