@@ -32,14 +32,14 @@ xcode-select --install
 Su Ubuntu:
 
 ```
-sudo apt install ruby-full ruby-bundler zlib1g-dev
+sudo apt install build-essential git ruby-full ruby-bundler zlib1g-dev
 ```
 
 Facciamo su github il *fork* del repository, poi cloniamo il nostro fork in locale: `git clone https://github.com/nomeutente/covid19italia.git` (ricordati di sostituire il tuo vero nome utente)
 
 Portiamoci all'interno della nuova cartella: `cd covid19italia`
 
-Installiamo tutte le dipendenze del progetto: `bundle install`
+Installiamo tutte le dipendenze del progetto: `bundle install --path vendor/bundle`
 
 ## Facciamo partire il sito!
 Eseguiamo, sempre nella cartella covid19italia, `bundle exec jekyll serve`
@@ -61,16 +61,6 @@ bundle exec jekyll build
 ```
 
 ## Risoluzione di eventuali errori
-#### Comparsa dell'errore: `Invalid date '<%= Time.now.strftime('%Y-%m-%d %H:%M:%S %z') %>'`
-Se si sono installate le dipendenze del progetto in ./vendor invece che a livello globale (evitando di usare sudo quindi),
-
-nella directory ./vendor saranno presenti dei test di jekyll che pero' non saranno eseguiti correttamente,
-
-per risolvere e' necessario aggiungere
-
-`exclude: [vendor]`
-
-alla fine del file _config.yml
 
 #### Per aprire il sito da un altro computer della rete
 Se fate girare il sito su una macchina con Linux e sviluppate sotto Windows dovrete aggiungere la riga
