@@ -1,6 +1,7 @@
 Questa breve guida ti spiegherà come creare sul tuo computer una copia del sito. In questo modo le modifiche al codice saranno immediatamente visibili nella tua copia locale, e potrai testare tutti i miglioramenti che stai progettando. Cominciamo!
 
 ## Prerequisiti
+
 Dovrai installare sul tuo computer alcuni software per lo sviluppo. Nelle pagine linkate trovi tutte le istruzioni in dettaglio.
 
 - Il linguaggio di programmazione [Ruby](https://www.ruby-lang.org/it/documentation/installation/)
@@ -13,7 +14,20 @@ Glisseremo anche su molti dettagli di git e Github, rimandandovi all'altra guida
 I comandi da inserire nel terminale (anche copia-incollando) saranno indicati in questo modo: `comando di esempio`
 
 ## Predisposizione dell'ambiente
-Per prima cosa verifichiamo di avere installato bundler, che a sua volta ci aiuterà a installare tutte le dipendenze che ci servono.
+
+Per prima cosa verifichiamo di avere installato Ruby e bundler, che a sua volta ci aiuterà a installare tutte le dipendenze che ci servono.
+
+Su Mac con Homebrew:
+
+```
+brew install ruby
+```
+
+installa _command line developer tools_
+```
+xcode-select --install
+```
+
 
 Su Ubuntu:
 
