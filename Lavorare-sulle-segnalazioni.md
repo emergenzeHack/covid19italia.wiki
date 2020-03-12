@@ -1,3 +1,5 @@
+### Struttura
+
 Le segnalazioni devono mantenere questa struttura:
 
 ```
@@ -8,6 +10,7 @@ Campo2: Descrizione del campo2
 
 </yamldata></pre>
 ```
+
 
 Il titolo dell'Issue diventa il titolo della segnalazione sul sito frontale.
 
