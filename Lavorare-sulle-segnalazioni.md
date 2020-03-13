@@ -57,9 +57,9 @@ Il primo valore è la Latitudine, il secondo la Longitudine (obbligatori). Il te
 ```
 Da_chi_offerta: comitati di quartiere
 Descrizione: 'Iniziativa di cittadini e cittadine, comitati ed associazioni del Quartiere
-  1 (Centro storico) di Firenze: consegnano cibo e beni primari a chi ne fa richiesta.'
+ (Centro storico) di Firenze: consegnano cibo e beni primari a chi ne fa richiesta.'
 Destinatari: Consegna di cibo e generi di prima necessità
-Link: https://www.facebook.com/occupazione.viadelleone/photos/a.1509376516009950/2648267292120861/?type=3&theater
+Link: https://google.it
 Natura: solidale
 Posizione: 43.768137 11.241812
 Tipo_di_soggetto: privato
