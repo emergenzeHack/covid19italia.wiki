@@ -66,20 +66,17 @@ Ci sono due numeri, separati da una virgola, sono latitudine e longitudine.
 
 Nella issue, va cliccato il tasto ... in alto a destra, quindi "edit".
 
-Si deve aggiungere una riga con scritto
-```
-Posizione: latitudine longitudine 0 0
-```
-
-Esempio:
-![GIF come georiferire issue](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/_doc/come_georiferire_issue.gif)
-
 Basta aggiungere (o modificare) il campo 'Posizione', in questo modo:
 
 ```
 Posizione: 43.768137 11.241812
 ```
 Il primo valore è la Latitudine, il secondo la Longitudine (obbligatori). Il terzo e il quarto indicano Altitudine e Precisione (metri). Questi ultimi due sono facoltativi.
+
+
+Esempio:
+![GIF come georiferire issue](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/_doc/come_georiferire_issue.gif)
+
 
 #### Esempio finale di segnalazione:
 
