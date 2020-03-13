@@ -60,21 +60,24 @@ Si può usare questo sito: [Nominatim](https://nominatim.openstreetmap.org/).
 
 In alto a destra c'è un tasto che si chiama "Show map bounds". Quando viene premuto, compare un rettangolo che contiene le coordinate. La riga più importante è "Last click".
 
-Ci sono due numeri, separati da una virgola, sono latitudine e longitudine.
+Ci sono due numeri, separati da una virgola, sono latitudine e longitudine. Copiateveli.
 
 ### Aggiungere le coordinate alla segnalazione
 
 Nella issue, va cliccato il tasto ... in alto a destra, quindi "edit".
 
-Basta aggiungere (o modificare) il campo 'Posizione', in questo modo:
+Adesso aggiungete (o modificate) il campo 'Posizione', aggiungendo le coordinate ottenute poco fa:
 
 ```
+...
 Posizione: 43.768137 11.241812
 ```
+
 Il primo valore è la Latitudine, il secondo la Longitudine (obbligatori). Il terzo e il quarto indicano Altitudine e Precisione (metri). Questi ultimi due sono facoltativi.
 
 
 Esempio:
+
 ![GIF come georiferire issue](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/_doc/come_georiferire_issue.gif)
 
 
