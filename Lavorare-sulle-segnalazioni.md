@@ -45,8 +45,7 @@ Attenzione: Sui campi su più righe, `'` è usato per delimitare il contenuto di
 
 ### Modificare (o aggiungere) geolocalizzazione
 
-Ci sono alcune issue che hanno un campo "Posizione", come questa:
-[https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/332](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/332)
+Ci sono alcune issue che hanno un campo "Posizione", come [questa](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/332)
 
 E finiscono nella mappa che c'è [qui](https://www.covid19italia.help/issues/)
 
@@ -54,7 +53,7 @@ Altre invece non ce l'hanno.
 
 ### Come trovare le coordinate di un luogo?
 
-Prendiamo (questa segnalazione su Milano) https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/334].
+Prendiamo ad esempio [questa](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/334) segnalazione su Milano) 
 
 Si può usare questo sito: [Nominatim](https://nominatim.openstreetmap.org/).
 
@@ -64,7 +63,7 @@ Ci sono due numeri, separati da una virgola, sono latitudine e longitudine. Copi
 
 ### Aggiungere le coordinate alla segnalazione
 
-Nella issue, va cliccato il tasto ... in alto a destra, quindi "edit".
+Adessa, sulla Issue, va cliccato il tasto ... in alto a destra, quindi "edit".
 
 Adesso aggiungete (o modificate) il campo 'Posizione', aggiungendo le coordinate ottenute poco fa:
 
