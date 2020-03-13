@@ -100,6 +100,7 @@ Titolo: Serve aiuto?
 Queste sono alcune delle politiche, linee guida e regole su cui è stato deciso:
 
 1. Non accettiamo segnalazioni riguardo ricerca scientifica (https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/315#issuecomment-598456738)
+2. Se alcuni campi sembrano invalidi, provare a correggerli o cercare maggiori informazioni su Google a partire dal titolo, NON chiudere immediatamente la Issue se non va il link o problemi analoghi.
 
 Per discutere o fornire feedback, aprite un Issue
 
