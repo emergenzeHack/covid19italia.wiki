@@ -71,7 +71,7 @@ Titolo: Serve aiuto?
 
 Queste sono alcune delle politiche, linee guida e regole su cui è stato deciso:
 
-A. Attualmente non accettiamo segnalazioni riguardo ricerca scientifica (https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/315#issuecomment-598456738)
+1. Non accettiamo segnalazioni riguardo ricerca scientifica (https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/315#issuecomment-598456738)
 
 Per discutere o fornire feedback, aprite un Issue
 
