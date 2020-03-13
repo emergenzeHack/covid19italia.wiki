@@ -1,4 +1,4 @@
-### Meccanismo
+## Meccanismo
 
 Ogni compilazione di un modulo di Covid19Italia genera - dopo circa 30 secondi - una nuova Issue [qui](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues). 
 
@@ -43,7 +43,7 @@ Attenzione: Sui campi su più righe, `'` è usato per delimitare il contenuto di
 
 5. Non rimuovete la Label "form", ci aiuta ad investigare l'origine delle segnalazioni.
 
-### Modificare (o aggiungere) geolocalizzazione
+## Aggiungere geolocalizzazione
 
 Ci sono alcune issue che hanno un campo "Posizione", come [questa](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/332)
 
@@ -95,7 +95,7 @@ Titolo: Serve aiuto?
 ```
 
 
-#### Politiche
+## Politiche
 
 Queste sono alcune delle politiche, linee guida e regole su cui è stato deciso:
 
