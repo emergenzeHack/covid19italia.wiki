@@ -39,11 +39,9 @@ Attenzione: Sui campi su più righe, `'` è usato per delimitare il contenuto di
 
 3. Le modifiche (inclusa la pubblicazione/depubblicazione) appaiono sul sito finale dopo massimo 15 minuti. Usate <kbd>CTRL</kbd>+<kbd>F5</kbd> oppure la modalità navigazione in anonimo se non vedete cambiamenti. Se dopo queste operazioni ancora le cose non vi tornano procedente ad aprire Issue riportando il problema. Le Issue sui moduli (campi, struttura, dati mancanti) vanno aperte su [covid19italia_forms](https://github.com/emergenzeHack/covid19italia_form/issues).
 
-4. Se avete bisogno di cambiare le Label che vengono preassegnate alle Issue, aprite una Issue.
+4. Se avete bisogno di cambiare le Label che vengono preassegnate alle Issue (quelle che vedete già assegnate automaticamente) segnalatecelo [qui](https://github.com/emergenzeHack/covid19italia_form/issues/new)
 
 5. Non rimuovete la Label "form", ci aiuta ad investigare l'origine delle segnalazioni.
-
-6. Attualmente non accettiamo segnalazioni riguardo ricerca scientifica (https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/315#issuecomment-598456738)
 
 #### Modificare (o aggiungere) geolocalizzazione
 
@@ -67,4 +65,13 @@ Posizione: 43.768137 11.241812
 Tipo_di_soggetto: privato
 Titolo: Serve aiuto?
 ```
+
+
+#### Politiche
+
+Queste sono alcune delle politiche, linee guida e regole su cui è stato deciso:
+
+A. Attualmente non accettiamo segnalazioni riguardo ricerca scientifica (https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/315#issuecomment-598456738)
+
+Per discutere o fornire feedback, aprite un Issue
 
