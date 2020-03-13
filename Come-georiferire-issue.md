@@ -7,7 +7,7 @@ E finiscono nella mappa che c'è [qui](https://www.covid19italia.help/issues/)
 Altre invece non ce l'hanno.
 
 ## Come trovare le coordinate di un luogo?
-Prendiamo (questa segnalazione su Milano)[https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/334].
+Prendiamo (questa segnalazione su Milano)https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/334].
 
 Si può usare (https://nominatim.openstreetmap.org/)[Nominatim].
 
@@ -17,5 +17,7 @@ Ci sono due numeri, separati da una virgola, sono latitudine e longitudine: nell
 Si deve aggiungere una riga con scritto
 Posizione: latitudine longitudine 0 0
 
+Esempio:
+![GIF come georiferire issue](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/_doc/come_georiferire_issue.gif)
 
  
