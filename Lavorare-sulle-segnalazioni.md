@@ -44,3 +44,13 @@ Attenzione: Sui campi su più righe, `'` è usato per delimitare il contenuto di
 5. Non rimuovete la Label "form", ci aiuta ad investigare l'origine delle segnalazioni.
 
 6. Attualmente non accettiamo segnalazioni riguardo ricerca scientifica (https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/315#issuecomment-598456738)
+
+#### Modificare (o aggiungere) geolocalizzazione
+
+Basta aggiungere (o modificare) il campo 'Posizione', in questo modo:
+
+```
+Posizione: 43.768137 11.241812 0 0
+```
+
+Il primo valore è la Latitudine, il secondo la Longitudine (obbligatori). Il terzo e il quarto indicano Altitudine e Precisione (metri). Questi ultimi due sono facoltativi e devono essere impostati a 0 quando non presenti.
