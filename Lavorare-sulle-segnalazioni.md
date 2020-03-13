@@ -50,10 +50,9 @@ Attenzione: Sui campi su più righe, `'` è usato per delimitare il contenuto di
 Basta aggiungere (o modificare) il campo 'Posizione', in questo modo:
 
 ```
-Posizione: 43.768137 11.241812 0 0
+Posizione: 43.768137 11.241812
 ```
-Il primo valore è la Latitudine, il secondo la Longitudine (obbligatori). Il terzo e il quarto indicano Altitudine e Precisione (metri). Questi ultimi due sono facoltativi e devono essere impostati a 0 quando non presenti.
-
+Il primo valore è la Latitudine, il secondo la Longitudine (obbligatori). Il terzo e il quarto indicano Altitudine e Precisione (metri). Questi ultimi due sono facoltativi.
 
 #### Esempio finale di segnalazione:
 
@@ -64,7 +63,7 @@ Descrizione: 'Iniziativa di cittadini e cittadine, comitati ed associazioni del 
 Destinatari: Consegna di cibo e generi di prima necessità
 Link: https://www.facebook.com/occupazione.viadelleone/photos/a.1509376516009950/2648267292120861/?type=3&theater
 Natura: solidale
-Posizione: 43.768137 11.241812 0 0
+Posizione: 43.768137 11.241812
 Tipo_di_soggetto: privato
 Titolo: Serve aiuto?
 ```
