@@ -18,6 +18,7 @@ Si deve aggiungere una riga con scritto
 Posizione: latitudine longitudine 0 0
 
 Esempio:
+
 ![GIF come georiferire issue](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/_doc/come_georiferire_issue.gif)
 
  
