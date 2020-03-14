@@ -43,13 +43,22 @@ Attenzione: Sui campi su più righe, `'` è usato per delimitare il contenuto di
 
 5. Non rimuovete la Label "form", ci aiuta ad investigare l'origine delle segnalazioni.
 
-## Aggiungere geolocalizzazione
+# Geolocalizzazione
 
 Ci sono alcune issue che hanno un campo "Posizione", come [questa](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues/332)
 
 E finiscono nella mappa che c'è [qui](https://www.covid19italia.help/issues/)
 
-Altre invece non ce l'hanno.
+## Verificare geolocalizzazione
+
+Se la segnalazione non ha una geolocalizzazione, lo script prova da solo a cercare nomi di comuni/città all'interno dei vari campi compilati. Se trova qualcosa, aggiunge *da solo* la posizione. Quando succede, viene applicata l'etichetta <kbd>Posizione da verificare</kbd> e il bot commenterà chiedendovi una conferma, dandovi anche un link a quelle coordinate per vedere subito se hanno senso o no.
+
+Se anche dopo questo tentativo non si trova una posizione, viene applicata l'etichetta <kbd>Posizione mancante</kbd> così da poter filtrare tutte quelle che ne hanno ancora bisogno.
+
+
+## Aggiungere geolocalizzazione
+
+Quindi, le issue segnalate con la label <kbd>Posizione mancante</kbd> hanno bisogno di un intervento manuale che aggiunga la posizione.
 
 ### Come trovare le coordinate di un luogo?
 
