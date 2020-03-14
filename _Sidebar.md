@@ -1,13 +1,13 @@
 
 [Home](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-usa-Github)
 
-[Come aprire un ISSUE](https://github.com/emergenzeHack/covid19italia/wiki/Come-aprire-un-ISSUE)
+[Come si usa Github](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-usa-Github)
 
 [Come funziona (in breve) il "metodo TCI"](https://github.com/emergenzeHack/covid19italia/wiki/Come-funziona-(in-breve)-il-%22metodo-TCI%22)
 
-[Come si inserisce un elemento in PRESS](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-inserisce-un-elemento-in-PRESS)
+[Come aprire un ISSUE](https://github.com/emergenzeHack/covid19italia/wiki/Come-aprire-un-ISSUE)
 
-[Come si usa Github](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-usa-Github)
+[Come si inserisce un elemento in PRESS](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-inserisce-un-elemento-in-PRESS)
 
 [Lavorare sulle segnalazioni](https://github.com/emergenzeHack/covid19italia/wiki/Lavorare-sulle-segnalazioni)
 
