@@ -1,4 +1,4 @@
-## Meccanismo
+# Meccanismo
 
 Ogni compilazione di un modulo di Covid19Italia genera - dopo circa 30 secondi - una nuova Issue [qui](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues). 
 
