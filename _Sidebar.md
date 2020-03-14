@@ -1,9 +1,9 @@
 
-[Home](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-usa-Github)
+[Home](https://github.com/emergenzeHack/covid19italia/wiki)
 
 Introduzione
 
-- [Come si usa Github](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-usa-Github)
+- [Come si usa GitHub](https://github.com/emergenzeHack/covid19italia/wiki/Come-si-usa-Github)
 - [Come funziona (in breve) il "metodo TCI"](https://github.com/emergenzeHack/covid19italia/wiki/Come-funziona-(in-breve)-il-%22metodo-TCI%22)
 - [Come aprire un ISSUE](https://github.com/emergenzeHack/covid19italia/wiki/Come-aprire-un-ISSUE)
 
