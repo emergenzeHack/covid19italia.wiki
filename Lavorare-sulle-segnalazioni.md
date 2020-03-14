@@ -98,6 +98,7 @@ Esempio:
 #### Esempio finale di segnalazione:
 
 ```
+<pre><yamldata>
 Da_chi_offerta: comitati di quartiere
 Descrizione: 'Iniziativa di cittadini e cittadine, comitati ed associazioni del Quartiere
  (Centro storico) di Firenze: consegnano cibo e beni primari a chi ne fa richiesta.'
@@ -107,6 +108,7 @@ Natura: solidale
 Posizione: 43.768137 11.241812
 Tipo_di_soggetto: privato
 Titolo: Serve aiuto?
+</yamldata></pre>
 ```
 
 
