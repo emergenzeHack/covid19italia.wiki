@@ -13,6 +13,15 @@ Per essere aggiunto alla lista degli sviluppatori del repository apri un issue [
 
 *Covid19Italia è un progetto in divenire*, per suggerire miglioramenti apri un [issue qui](https://github.com/emergenzeHack/covid19italia/issues). Alla stessa pagina puoi vedere le segnalazioni aperte dagli altri utenti; da lì puoi vedere quello che c'è ancora da fare e da sistemare.
 
+
+I repository Github che usiamo sono
+* [QUESTO](https://github.com/emergenzeHack/covid19italia) per lo sviluppo del sito web
+* [QUESTO](https://github.com/emergenzeHack/covid19italia_segnalazioni) per la raccolta e la moderazione delle segnalazioni
+* [QUESTO](https://github.com/emergenzeHack/covid19italia_data) per l'archiviazione dei dati aperti da noi prodotti
+* [QUESTO](https://github.com/emergenzeHack/covid19italia_form) per lo sviluppo del form di inserimento segnalazioni
+* [QUESTO](https://github.com/emergenzeHack/covid19italia_app) per lo sviluppo di una APP mobile
+
+
 Grazie, aspettiamo il tuo aiuto!
 
 ## Riuso
