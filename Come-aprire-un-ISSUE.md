@@ -17,5 +17,6 @@ Puoi allegare un file trascinandolo nel campo descrizione.
 Quando hai fatto fai click su "Submit new issue"
 
 Note: i manutentori del progetto possono
+
 - Creare un template per gli issue in un progetto. I template includono comandi che il manutentore del progetto sceglie di mostrare nella descrizione dell'issue.
 - Disabilitare gli issue per un progetto.
