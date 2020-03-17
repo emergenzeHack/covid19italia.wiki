@@ -37,6 +37,8 @@ sudo apt install build-essential git ruby-full ruby-bundler zlib1g-dev
 
 Facciamo su github il *fork* del repository, poi cloniamo il nostro fork in locale: `git clone https://github.com/nomeutente/covid19italia.git` (ricordati di sostituire il tuo vero nome utente)
 
+Se si lavora sui dati (_data/) bisognerà forkare e lavorare su covid19italia_data invece che su covid19italia.
+
 Portiamoci all'interno della nuova cartella: `cd covid19italia`
 
 Installiamo tutte le dipendenze del progetto: `bundle install --path vendor/bundle`
