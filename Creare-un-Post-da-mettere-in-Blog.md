@@ -3,7 +3,7 @@ Per creare un post da inserire in questo sito puoi operare cosi:
 
 Il file dovrà essere nominato in questo modo: `AAAA-M-GG-TITOLO-SENZA-SPAZI.md` ad esempio `2016-8-24-Siamo-online.md`
 
-Il file dovrà essere compilato come un normale file di testo a partire da uno [come questo](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/_posts/2016-8-26-usare-waze.md).
+Il file dovrà essere compilato come un normale file di testo a partire da uno [come questo](https://raw.githubusercontent.com/emergenzeHack/terremotocentro/master/_posts/2016-8-26-usare-waze.md).
  
 Nel campo layout si dovrà inserire la categoria in cui si vuol inserire il post (**blog** per la pagina del Blog).
 
