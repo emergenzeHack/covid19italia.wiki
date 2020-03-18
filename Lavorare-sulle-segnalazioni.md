@@ -39,7 +39,18 @@ righe
 Campo2: Questo campo invece è su una sola riga
 ```
 
-Attenzione: Sui campi su più righe, `'` è usato per delimitare il contenuto di un campo quindi non può essere usato con la normale funzione di apostrofo all'interno. Per poter usare `'` letteralmente, e non come delimitatore, utilizzare `\'`
+Attenzione: I campi su più righe devono essere delimitati da `'` (uno all'inizio e uno alla fine del campo). `'` è usato per delimitare il contenuto di un campo quindi non può essere usato con la normale funzione di apostrofo all'interno. Per poter usare `'` letteralmente, e non come delimitatore, utilizzare `\'`
+
+Ad esempio, se volessi scrivere `l'altro` una volta per riga, in un campo multi campo, dovrei fare così:
+
+```
+'
+L\'altro
+L\'altro
+'
+```
+
+`'` viene utilizzato come delimitatore, mentre viene scritto `\` per usarlo letteralmente. Nella segnalazizone finale verrà poi mostrato semplicemente come `'`.
 
 2. Il titolo dell'Issue diventa il titolo della segnalazione sul sito frontale.
 
