@@ -23,6 +23,11 @@ Su Mac con Homebrew:
 brew install ruby
 ```
 
+installa la gem bundle
+```
+sudo gem install bundler:1.17.3
+```
+
 installa _command line developer tools_
 ```
 xcode-select --install
