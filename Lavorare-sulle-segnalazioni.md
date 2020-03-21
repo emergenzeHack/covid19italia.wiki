@@ -105,9 +105,14 @@ Esempio:
 
 ![GIF come georiferire issue](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/_doc/come_georiferire_issue.gif)
 
-### Inserimento manuale di regione e/o provincia
+### Inserimento manuale di regione e/o provincia e/o comune
 
-Ci possono essere delle segnalazioni che hanno una regione o provincia di riferimento, ma per le quali non ha senso inserire una coppia di coordinate. Perché queste segnalazioni vengano comunque elencate nella pagina per regione o per provincia, si può inserire un campo nei dati del tipo
+#### Come sapere quale regione/provincia/comune ha individuato il sistema?
+
+Guardando sul sito nella pagina www.covid19italia.help/issues/<numero issue>
+(ad esempio https://www.covid19italia.help/issues/748/) se la segnalazione ha una posizione già inserita, i valori Provincia e Regione sono quelli riconosciuti in base ai dati geografici. **In questo caso, se ci sono errori, sarebbe più utile sistemare la posizione**.
+
+Ci possono essere delle segnalazioni che hanno una regione o provincia o un Comune di riferimento, ma per le quali non ha senso inserire una coppia di coordinate. Perché queste segnalazioni vengano comunque elencate nella pagina per regione o per provincia, si può inserire un campo nei dati del tipo
 
 ```
 regione_manuale: Veneto
@@ -118,9 +123,15 @@ oppure
 ```
 provincia_manuale: Bologna
 ```
+oppure
+
+```
+comune_manuale: Cento
+```
+
 (Naturalmente non avendo una posizione la segnalazione non sarà visualizzata in mappa)
 
-NB Attenzione all'ortografia del nome: dev'essere esattamente quello che è utilizzato dalle altre segnalazioni.
+**NB Attenzione all'ortografia del nome: dev'essere esattamente quello che è utilizzato dalle altre segnalazioni.**
 
 #### Esempio finale di segnalazione:
 
