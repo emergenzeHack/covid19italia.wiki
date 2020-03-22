@@ -1,1 +1,0 @@
-La wiki ora è [qui](https://github.com/emergenzeHack/covid19italia/tree/master/wiki)
