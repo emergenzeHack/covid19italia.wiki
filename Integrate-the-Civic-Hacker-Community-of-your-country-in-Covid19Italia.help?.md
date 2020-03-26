@@ -2,13 +2,15 @@ The project is open in terms of code, data and in terms of approaches to informa
 
 We need the help of active citizens of the world in other to be help people in different countries. 
 
-# If you are interested in development of this project for your country you can contribute in different ways:
+## Are you are interested in development of this project for your country? 
+
+You can contribute in different ways:
 
 * Do you have a civic hackers community to develop coding? Ok. You can start to open issues, discuss here and make a part of  job on Github [here](https://github.com/emergenzeHack/covid19italia/issues).
 
 * Do you have other active citizens or associations? Ok. You can also contribute to the translation in your country languages, translate part of the website and then you can pull request in the Github Repo Or you can send your translation with a specific issue [here](https://github.com/emergenzeHack/covid19italia/issues) asking to add the translation.
 
-# How organize your community?
+## How organize your community to crowdsource reports?
 
 In addition to civic hacker community the most important part of the project is composed by a Reports Moderation Team.
 
@@ -18,3 +20,4 @@ You can also have your specific domain, we try to manage with CNAME on Github th
 
 Here a little diagram to explain how the project is organized in multi-country configuration. We wait you! Thanks!
 
+[](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/images/process_diagram.png)
