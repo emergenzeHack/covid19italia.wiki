@@ -14,9 +14,14 @@ You can contribute in different ways:
 
 In addition to civic hacker community the most important part of the project is composed by a Reports Moderation Team.
 
-You need one Moderation Team Active for your country (in order to moderate and verify every report that you receive). You need a Github Repo to store the reports [like this one](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues) in order to organize reporting with labels and in order to make moderation with your moderation team. Make also the list of the LABELS to organize your reports in categories (example: request of help, news, fake news etc etc...). When you are ready with this please open an issue [here](https://github.com/emergenzehack/covid19italia/issues/new?title=%5BNewCountryCollaboration%5D), describing your country and your situation so we can abilitate the possibility to send reporting and collect your data for your country using the same process and platform!
+You need one Moderation Team active for your country (in order to moderate and verify every report that you receive). 
+You need a Github Repo to store the reports [like this one](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues) in order to organize reporting with labels and in order to make moderation with your moderation team. 
+Be sure that you have prepared a list of LABELS to organize your reports in categories (example: request of help, news, fake news etc etc...). 
+When you are ready with this please open an issue [here](https://github.com/emergenzehack/covid19italia/issues/new?title=%5BNewCountryCollaboration%5D), describing your country and your situation so we can abilitate the possibility to send reporting and collect your data for your country using the same process and platform! 
 
-You can also have your specific domain, we try to manage with CNAME on Github the redirect on the right web page.
+You can also indicate your specific domain in the issue, we try to manage (with CNAME file on Github) the redirect on the right web page.
+
+**From the moment when you will integrate your Moderation Team will be able to see in the Github Reports repo your report, will accept the reports and then the reports will be publish on the website.**
 
 Here a little diagram to explain how the project is organized in multi-country configuration. We wait you! Thanks!
 
