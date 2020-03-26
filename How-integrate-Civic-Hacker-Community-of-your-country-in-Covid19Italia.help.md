@@ -21,6 +21,8 @@ When you are ready with this please open an issue [here](https://github.com/emer
 
 You can also indicate your specific domain in the issue, we try to manage (with CNAME file on Github) the redirect on the right web page.
 
+We will ask you a minimal collaboration to create your report forms and to translate same part of the platform if will necessary and then... you can start!
+
 **From the moment when you will integrate your Moderation Team will be able to see in the Github Reports repo your report, will accept the reports and then the reports will be publish on the website.**
 
 Here a little diagram to explain how the project is organized in multi-country configuration. We wait you! Thanks!
