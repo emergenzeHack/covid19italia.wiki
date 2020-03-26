@@ -20,4 +20,4 @@ You can also have your specific domain, we try to manage with CNAME on Github th
 
 Here a little diagram to explain how the project is organized in multi-country configuration. We wait you! Thanks!
 
-[](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/images/process_diagram.png)
+![](https://raw.githubusercontent.com/emergenzeHack/covid19italia/master/images/process_diagram.png)
