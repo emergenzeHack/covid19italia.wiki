@@ -18,25 +18,19 @@ You need one Moderation Team active for your country (in order to moderate and v
 
 When you are ready with this please open an issue [here](https://github.com/emergenzehack/covid19italia/issues/new?title=%5BNewCountryCollaboration%5D), describing your country and your situation so we can abilitate the possibility to send reporting and collect your data for your country using the same process and platform!
 
-Here the basic step to integrate you in our platform:
+Here the basic step to integrate you in our platform (we can support you in this procedure):
 
-* Be sure to have at least a [Telegram](https://web.telegram.org/#/login) account to contact us.
+1. Be sure to have at least a [Telegram](https://web.telegram.org/#/login) account to contact us.
 
-* Be sure to have at least a [Github](www.github.com) Account to moderate issues and make modifications to the web platform.
+2. Be sure to have at least a [Github](www.github.com) Account to moderate issues and make modifications to the web platform.
 
-* 
+3. Be sure to have at least a [Kobo](https://kobo.humanitarianresponse.info/) Toolbox account in order to manage your webforms
 
-You need a Github Repo to store the reports [like this one](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues) in order to organize reporting with labels and in order to make moderation with your moderation team. 
-Be sure that you have prepared a list of LABELS to organize your reports in categories (example: request of help, news, fake news etc etc...). 
+4. You will need a Github Repo to store the reports [like this one](https://github.com/emergenzeHack/covid19italia_segnalazioni/issues) in order to organize reporting with labels and in order to make moderation with your moderation team. 
+
+5. Be sure that you have a list of LABELS to organize your reports in categories (example: request of help, news, fake news etc etc...). 
  
-
-You can also indicate your specific domain in the issue, we try to manage (with CNAME file on Github) the redirect on the right web page.
-
-
-We will ask you a minimal collaboration to create your report forms and to translate same part of the platform if will necessary and then... you can start. 
-
-
-
+6. For the domain, we can provide you a web address or you can indicate your specific domain, we try to manage a redirect on the right web page.
 
 **From the moment when you will integrate your Moderation Team will be able to see in the Github Reports repo your report, will accept the reports and then the reports will be publish on the website.**
 
