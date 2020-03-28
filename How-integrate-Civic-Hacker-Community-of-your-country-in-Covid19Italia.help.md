@@ -25,8 +25,11 @@ Here the basic step to integrate you in our platform (we can support you in this
 2. At least a [Github](www.github.com) Account to moderate issues and make modifications to the web platform. We create a Github editor group for reports management.
 
 3. At least a [Kobo](https://kobo.humanitarianresponse.info/) Toolbox account in order to manage your webforms and translate them. We will share basic form that you have to translate in your language in this way:
+- Go into your Kobo Profile and search the web form shared by us.
+- Under "Current version" of Web For click on the world icon "Manage Translations"
 - Add a "your" language on the Kobo Forms
-- Set it as default
+- Near the desired language, click again the world icon "Update Translations"
+- Set "your" language as default
 - Re-deploy the form
 
 4. A Github Repo to store the reports [like this one 
