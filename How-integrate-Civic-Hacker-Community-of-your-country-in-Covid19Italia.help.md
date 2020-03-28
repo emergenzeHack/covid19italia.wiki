@@ -2,10 +2,7 @@ The project is open in terms of code, data and in terms of approaches to informa
 
 We need the help of active citizens of the world in other to be help people in different countries. 
 
-Our project is [Github](www.github.com) based. If you don't know Github you can look at this video as introduction.
-
-<iframe width="560" height="315" src="https://www.youtube.com/embed/noZnOSpcjYY" frameborder="0" allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
-
+Our project is [Github](www.github.com) based. If you don't know Github you can look at [this video](https://www.youtube.com/watch?v=noZnOSpcjYY&t) as introduction.
 
 ## Are you are interested in development of this project for your country? 
 
