@@ -2,6 +2,10 @@ The project is open in terms of code, data and in terms of approaches to informa
 
 We need the help of active citizens of the world in other to be help people in different countries. 
 
+Our project is [Github](www.github.com) based. If you don't know Github you can look at this video as introduction.
+
+![](https://youtu.be/noZnOSpcjYY)
+
 ## Are you are interested in development of this project for your country? 
 
 You can contribute in different ways:
@@ -37,7 +41,9 @@ Here the basic step to integrate you in our platform (we can support you in this
 
 5. A Github Repo to store platform data.
 
-6. A branch of our master platform branch on Github.
+6. A branch of our master platform branch on Github. We create a branch for your website so you can edit something if you want. If you need information on Github branch development you can look at this video
+
+
 
 7. Be sure that you have a list of LABELS to organize your reports in categories (example: request of help, news, fake news etc etc...). 
  
